@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# WorkSphere 2.0 – Employee Management System
 
-## Getting Started
+A modern full-stack workforce management application built with Next.js, React, PostgreSQL and Drizzle ORM.
 
-First, run the development server:
+## Overview
+
+WorkSphere 2.0 helps organizations manage employees, projects, tasks, approvals and team communication through a centralized platform.
+
+## Features
+
+- Role-based authentication and access control
+- Employee management
+- Employee approval system
+- Project management
+- Task management
+- TeamSpace communication
+- Notifications
+- Role-specific dashboards
+
+## Screenshots
+
+Add your actual screenshots in the `screenshots` folder.
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/01-admin-dashboard.png)
+
+### Employee Management
+![Employee Management](screenshots/02-employees.png)
+
+### Projects and Tasks
+![Projects and Tasks](screenshots/03-projects-tasks.png)
+
+### TeamSpace
+![TeamSpace](screenshots/04-teamspace.png)
+
+## Technologies Used
+
+- Next.js
+- React.js
+- JavaScript
+- Tailwind CSS
+- PostgreSQL
+- Drizzle ORM
+- Git and GitHub
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sahilhatkar7/Worksphere_for_Employee.git
+```
+
+Navigate into the project:
+
+```bash
+cd Worksphere_for_Employee
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Configure your local environment variables using `.env.example`.
+
+Run database migrations and seed data according to the project setup.
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Developer
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Sahil Hatkar**
 
-## Learn More
+Full Stack Developer
 
-To learn more about Next.js, take a look at the following resources:
+GitHub: https://github.com/sahilhatkar7
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Portfolio: https://sahilhatkar7.github.io/Portfolio_web/
